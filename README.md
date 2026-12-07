@@ -1,48 +1,35 @@
 # Hey, I'm Amna Khan! 👋
 
-### Software Engineer | AI Engineer | Backend & Cloud
+### Full-Stack & Applied AI Engineer | Multi-Agent Systems, Voice AI & Cloud
 
-I’m a Software Engineer with nearly **3 years of experience** building and deploying software applications, AI-powered products, and scalable backend systems.
+I’m a **Full-Stack & Applied AI Engineer with 5 years of experience** taking ambiguous business problems from initial scoping to adopted production systems—shipping **6+ customer-facing SaaS platforms, multi-agent RAG workflows, and sub-second real-time voice agents**.
 
-I enjoy turning complex problems into practical solutions — understanding business workflows, identifying opportunities for AI, and building systems that make processes smarter and more efficient.
+I care about what happens *after* the prototype: messy third-party integrations, latency and LLM unit economics, automated evaluation suites, financial guardrails, and getting real teams to trust and adopt what ships.
 
-From designing backend architectures and integrating LLMs to deploying applications on AWS and troubleshooting production systems, I enjoy taking ownership of the entire development lifecycle.
+---
+
+### ⚙️ What I Focus On
+
+- **End-to-End Product Delivery:** Owning the full lifecycle from client discovery, data modeling, and API design through React/Next.js frontends, AWS deployment, and post-launch optimization.
+- **Production Agentic & Voice AI:** Building multi-agent orchestration (`LangGraph`), hybrid `pgvector` RAG, and real-time voice agents backed by automated eval harnesses, caching, and fallback guardrails.
+- **Scalable Cloud & Integrations:** Designing serverless and containerized AWS architectures, payment webhooks (`Stripe`, `NetCommerce`), OAuth 2.0/JWT auth, and high-concurrency `PostgreSQL`/`Redis` data layers.
+
+---
 
 ### 🚀 Tech Stack
 
-**Languages:** Python, JavaScript, TypeScript
+**Languages:** Python, TypeScript, JavaScript (ES6+)
 
-**Backend:** Django, Django REST Framework, FastAPI, Node.js, Express.js
+**AI, Agents & Voice:** LangGraph, Multi-Agent Systems, Hybrid RAG, Real-Time Voice AI (Twilio, LiveKit, WebRTC, Deepgram, ElevenLabs), OpenAI, Claude, Gemini, OpenRouter, CLIPSeg, Automated Evals & Guardrails
 
-**Frontend:** React, Next.js, Tailwind CSS
+**Backend & Full-Stack:** FastAPI, Django, Django REST Framework, Node.js, Express.js, React, Next.js, Tailwind CSS, REST, WebSockets, OAuth 2.0/JWT
 
-**AI & Agentic Systems:** LLM Integration, RAG, LangGraph, AI Agents, Tool Calling, Vector Databases, OpenAI, Gemini
+**Cloud, Data & DevOps:** AWS (Lambda, API Gateway, EC2, ECS, S3, DynamoDB, CloudFront, EventBridge, Cognito), PostgreSQL (`pgvector`), MongoDB, MySQL, Redis, Supabase, Firebase, Docker, Nginx, CI/CD
 
-**Cloud & DevOps:** AWS (Lambda, API Gateway, EC2, ECS, S3, DynamoDB, CloudFront, EventBridge, Cognito), Docker, CI/CD
-
-**Databases:** PostgreSQL, pgvector, DynamoDB, Firebase
-
-### 🤖 What I Work On
-
-- **Backend Engineering:** Designing scalable REST APIs, database architectures, and distributed backend services.
-- **AI Engineering:** Building AI-powered applications, integrating LLMs, developing agentic workflows, and implementing RAG-based systems.
-- **Cloud Infrastructure:** Deploying and managing applications on AWS, working with serverless architectures, containers, and cloud services.
-- **Workflow Automation:** Identifying repetitive business processes and building intelligent automation solutions.
-- **End-to-End Development:** Taking products from requirements and architecture to implementation, deployment, and production support.
-
-### 💡 Beyond the Code
-
-- Always curious about emerging AI technologies and how they can solve real-world problems.
-- Enjoy working closely with teams and understanding the business behind the product.
-- Believe in ownership, continuous learning, and finding solutions rather than excuses.
+---
 
 ### 🤝 Let's Connect
 
-I'm always interested in collaborating on meaningful products, exploring new technologies, and building solutions that make a difference.
+Always open to discussing **Applied AI**, **Forward Deployed Engineering**, **Voice AI**, and **Full-Stack SaaS** architectures—or collaborating on meaningful products.
 
 **Always find a way or make one.** 🚀
-
-<!---
-AmnaKhan15/AmnaKhan15 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
